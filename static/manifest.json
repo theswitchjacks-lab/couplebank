@@ -1,0 +1,9 @@
+{
+  "name": "Couple Bank",
+  "short_name": "Bank",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e90ff",
+  "icons": []
+}
