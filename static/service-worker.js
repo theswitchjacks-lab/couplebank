@@ -1,4 +1,4 @@
-const CACHE_NAME = "couple-bank-v2";
+const CACHE_NAME = "couple-bank-v3";
 
 const urlsToCache = [
   "/",
